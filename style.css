@@ -1,0 +1,22 @@
+/* Reset + base */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+/* Center the canvas in the window */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* p5 canvas element */
+canvas {
+  display: block;
+}
